@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+	<welcome-file-list>
+		<welcome-file>home.jsp</welcome-file>
+	</welcome-file-list>
+	
+	
+	<servlet>
+    <servlet-name>ViewFees</servlet-name>
+    <servlet-class>com.studentManagement.ViewFees</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ViewFees</servlet-name>
+    <url-pattern>/ViewFees</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>SpaidFee</servlet-name>
+    <servlet-class>com.studentManagement.SpaidfessDetail</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SpaidFee</servlet-name>
+    <url-pattern>/SpaidfessDetail</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>timetable</servlet-name>
+    <servlet-class>com.studentManagement.Timetable</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>timetable</servlet-name>
+    <url-pattern>/Timetable</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>ViewTimetable</servlet-name>
+  <servlet-class>com.studentManagement.ViewtimeTable</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>ViewTimetable</servlet-name>
+  <url-pattern>/ViewtimeTable</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>Feedback</servlet-name>
+  <servlet-class>com.studentManagement.Feedback</servlet-class>
+</servlet>
+
+<servlet-mapping>
+  <servlet-name>Feedback</servlet-name>
+  <url-pattern>/Feedback</url-pattern>
+</servlet-mapping>
+
+	
+	
+	
+</web-app>
+
+
